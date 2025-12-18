@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: raw
+    database: TAXI_ANALYTICS
+    schema: RAW
+    tables:
+      - name: yellow_taxi_raw
